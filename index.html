@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ka" data-lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ყვავილების ზღვა — ბათუმი</title>
+  <meta name="description" content="ყვავილების ზღვა — ახალი ყვავილები და თაიგულები ბათუმში. ვარდები, ლილიები, გერბერები და სხვა." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-lang="ka">
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="ყვავილების ზღვა">
+        <img src="assets/logo.svg" alt="" class="brand__logo" />
+        <span class="brand__text">
+          <span class="brand__name">ყვავილების ზღვა</span>
+          <span class="brand__sub" data-i18n="brand.sub">ყვავილების მაღაზია • ბათუმი</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link" data-i18n="nav.home">მთავარი</a>
+        <a href="#catalog" class="nav__link" data-i18n="nav.flowers">ყვავილები</a>
+        <a href="#about" class="nav__link" data-i18n="nav.about">ჩვენ შესახებ</a>
+        <a href="#contact" class="nav__link" data-i18n="nav.contact">კონტაქტი</a>
+      </nav>
+
+      <div class="header__right">
+        <div class="lang" role="group" aria-label="Language">
+          <button class="lang__btn is-active" data-lang-btn="ka">ქარ</button>
+          <button class="lang__btn" data-lang-btn="en">EN</button>
+          <button class="lang__btn" data-lang-btn="ru">РУ</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <div class="container hero__content">
+      <span class="hero__kicker reveal" data-i18n="hero.kicker">ახალი ყვავილები • ბათუმი</span>
+      <h1 class="hero__title reveal">ყვავილების ზღვა</h1>
+      <p class="hero__tagline reveal" data-i18n="hero.tagline">ულამაზესი ყვავილები ყოველი დღისთვის და განსაკუთრებული მომენტებისთვის</p>
+      <div class="hero__actions reveal">
+        <a href="#catalog" class="btn btn--primary" data-i18n="hero.cta1">ყვავილების ნახვა</a>
+        <a href="tel:+995511474885" class="btn btn--ghost">
+          <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg>
+          <span data-i18n="hero.cta2">დარეკეთ ახლავე</span>
+        </a>
+      </div>
+    </div>
+
+    <a href="#catalog" class="hero__scroll" aria-label="scroll">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== Catalog ===== -->
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__kicker" data-i18n="catalog.kicker">კატალოგი</span>
+        <h2 class="section__title" data-i18n="catalog.title">ჩვენი ყვავილები</h2>
+        <p class="section__subtitle" data-i18n="catalog.subtitle">შეეხეთ ნებისმიერ ყვავილს შესაკვეთად — ჩვენ მოგემსახურებით</p>
+      </div>
+
+      <div class="grid" id="catalog-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section section--alt" id="about">
+    <div class="container about">
+      <div class="about__media reveal">
+        <img src="assets/img/dutch-rose.jpg" alt="" loading="lazy" />
+        <div class="about__media-badge">
+          <strong data-i18n="about.badge_num">15+</strong>
+          <span data-i18n="about.badge_text">წლის გამოცდილება</span>
+        </div>
+      </div>
+      <div class="about__text reveal">
+        <span class="section__kicker" data-i18n="about.kicker">ჩვენ შესახებ</span>
+        <h2 class="section__title" data-i18n="about.title">ოჯახური ყვავილების მაღაზია ბათუმში</h2>
+        <p data-i18n="about.p1">„ყვავილების ზღვა" — ბათუმის გულში მდებარე ოჯახური ყვავილების მაღაზიაა. წლების განმავლობაში ჩვენ ვამზადებთ ახალ, სურნელოვან თაიგულებს სიყვარულითა და ზრუნვით.</p>
+        <p data-i18n="about.p2">ვარდები, ლილიები, გერბერები და კიდევ ბევრი — ყოველდღე ახალი მიწოდება. შემოგვიერთდით და აირჩიეთ თქვენი საუკეთესო ყვავილი.</p>
+        <ul class="about__list">
+          <li><span class="dot"></span><span data-i18n="about.f1">ახალი ყვავილები ყოველდღე</span></li>
+          <li><span class="dot"></span><span data-i18n="about.f2">ხელით შექმნილი თაიგულები</span></li>
+          <li><span class="dot"></span><span data-i18n="about.f3">მზრუნველი მომსახურება</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__kicker" data-i18n="contact.kicker">კონტაქტი</span>
+        <h2 class="section__title" data-i18n="contact.title">დაგვიკავშირდით</h2>
+      </div>
+
+      <div class="contact">
+        <a href="tel:+995511474885" class="contact__card reveal">
+          <div class="contact__ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg>
+          </div>
+          <span class="contact__label" data-i18n="contact.phone_label">ტელეფონი</span>
+          <span class="contact__value">511 47 48 85</span>
+        </a>
+
+        <div class="contact__card reveal">
+          <div class="contact__ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          </div>
+          <span class="contact__label" data-i18n="contact.address_label">მისამართი</span>
+          <span class="contact__value" data-i18n="contact.address_value">ბათუმი, საქართველო</span>
+        </div>
+
+        <div class="contact__card reveal">
+          <div class="contact__ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 4 2.3-1 1.7-5-2.9V6h2z"/></svg>
+          </div>
+          <span class="contact__label" data-i18n="contact.hours_label">სამუშაო საათები</span>
+          <span class="contact__value" data-i18n="contact.hours_value">ყოველდღე 09:00 – 21:00</span>
+        </div>
+      </div>
+
+      <div class="contact__cta reveal">
+        <a href="tel:+995511474885" class="btn btn--primary btn--lg">
+          <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg>
+          <span data-i18n="contact.cta">დარეკეთ შესაკვეთად</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.svg" alt="" class="footer__logo" />
+        <div>
+          <div class="brand__name">ყვავილების ზღვა</div>
+          <div class="footer__tagline" data-i18n="footer.tagline">ულამაზესი ყვავილები ბათუმში</div>
+        </div>
+      </div>
+      <div class="footer__copy">
+        <span>© <span id="year"></span> ყვავილების ზღვა.</span>
+        <span data-i18n="footer.rights">ყველა უფლება დაცულია.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating call button -->
+  <a href="tel:+995511474885" class="fab" aria-label="Call">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg>
+  </a>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
